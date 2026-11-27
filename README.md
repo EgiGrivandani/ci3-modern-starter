@@ -1,8 +1,8 @@
-# CodeIgniter 3 Modern Starter Template (PHP 8.5.12 ≤ versi < 8.6.0)
+# CodeIgniter 3 Modern Starter Template (PHP 8.5.12 ≤ versi < 8.7.0)
 
-Starter template **CodeIgniter 3 (v3.4.5 - PocketARC Edition)** yang telah dimodifikasi dengan struktur, fitur, keamanan modern bergaya **Laravel**, serta fondasi **Engineering Standard berbasis DDIA (*Designing Data-Intensive Applications*) & Clean Architecture**. Template ini dirancang dengan prinsip **Reliable, Scalable, Maintainable, Clean, dan Secure**.
+Starter template **CodeIgniter 3 (v3.4.9 - PocketARC Edition)** yang telah dimodifikasi dengan struktur, fitur, keamanan modern bergaya **Laravel**, serta fondasi **Engineering Standard berbasis DDIA (*Designing Data-Intensive Applications*) & Clean Architecture**. Template ini dirancang dengan prinsip **Reliable, Scalable, Maintainable, Clean, dan Secure**.
 
-> **Versi PHP wajib: mulai 8.5.12, hanya dalam seri 8.5.** Batasnya adalah `>=8.5.12` dan `<8.6.0`, sesuai `~8.5.12` di `composer.json`. Persyaratan ini berlaku untuk PHP CLI dan web server, baik di lokal maupun production.
+> **Versi PHP yang didukung: seri 8.5 mulai 8.5.12, serta seri 8.6 mulai 8.6.0.** Batasnya adalah `>=8.5.12` dan `<8.7.0`, sesuai `~8.5.12 || ~8.6.0` di `composer.json`. Persyaratan ini berlaku untuk PHP CLI dan web server, baik di lokal maupun production.
 
 > **📘 Dokumen Standar Programming**: Baca panduan lengkap 6 prinsip penulisan kode, aturan arsitektur 3-Layer, penamaan kode, transaksi database, dan standar API di **[CODING_STANDARD.md](CODING_STANDARD.md)**.
 
@@ -48,9 +48,10 @@ Starter template **CodeIgniter 3 (v3.4.5 - PocketARC Edition)** yang telah dimod
 ---
 
 ## 2. Spesifikasi & Tech Stack
-- **Framework Core**: [pocketarc/codeigniter](https://github.com/pocketarc/codeigniter) (`v3.4.5`)
-- **Kebutuhan PHP**: `>=8.5.12` dan `<8.6.0` (Composer: `~8.5.12`).
+- **Framework Core**: [pocketarc/codeigniter](https://github.com/pocketarc/codeigniter) (`v3.4.9`)
+- **Kebutuhan PHP**: `>=8.5.12` dan `<8.7.0` (Composer: `~8.5.12 || ~8.6.0`).
 - **Dependency Manager**: Composer
+- **Runtime formatter**: PHP **8.5** untuk `composer format` / `composer format:check`; PHP CS Fixer belum mendukung runtime 8.6. Dukungan aplikasi PHP 8.6 diuji terpisah dari formatter.
 - **Package Terpasang**:
   - `vlucas/phpdotenv` (`^5.6`) — Pembaca file `.env` standar industri.
   - `phpunit/phpunit` (`require-dev`) — Framework Unit Testing (hanya untuk development, tidak ikut ke production).
@@ -86,7 +87,7 @@ project-root/
 │   └── index.php              # Entry point utama yang bersih & ringkas
 ├── storage/
 │   └── private/               # File upload rahasia/privat (KTP, invoice) di luar public/ -> diakses via storage_path()
-├── system/                    # Core CodeIgniter 3.4.5 (Jangan diubah)
+├── system/                    # Core CodeIgniter 3.4.9 (Jangan diubah)
 ├── tests/                     # Unit Test PHPUnit
 │   ├── bootstrap.php          # Bootstrapper CI3 + .env untuk testing
 │   └── Unit/                  # Lokasi file unit test (*Test.php)

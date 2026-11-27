@@ -29,7 +29,7 @@ if (!defined('VIEWPATH')) {
 }
 
 if (!defined('CI_VERSION')) {
-	define('CI_VERSION', '3.4.5');
+	define('CI_VERSION', '3.4.9');
 }
 
 date_default_timezone_set(env('APP_TIMEZONE', 'Asia/Jakarta'));
